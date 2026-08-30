@@ -1,13 +1,13 @@
 import { ServiceItem, InstagramReel, Testimonial, FaqItem } from '../types';
 
 export const IMAGES = {
-  portrait: '/src/assets/images/dr_saba_original_portrait.png',
-  aboutPortrait: '/src/assets/images/dr_saba_original_portrait.png',
-  patientConsult: '/src/assets/images/dr_saba_original_portrait.png',
-  clinicInterior: '/src/assets/images/modern_dental_clinic_1788102493756.jpg',
-  featuredVideoThumb: '/src/assets/images/dr_saba_original_portrait.png',
-  reel1: '/src/assets/images/dr_saba_original_portrait.png',
-  reel2: '/src/assets/images/dr_saba_original_portrait.png',
+  portrait: '/images/dr_saba_original_portrait.png',
+  aboutPortrait: '/images/dr_saba_original_portrait.png',
+  patientConsult: '/images/dr_saba_original_portrait.png',
+  clinicInterior: '/images/modern_dental_clinic_1788102493756.jpg',
+  featuredVideoThumb: '/images/dr_saba_original_portrait.png',
+  reel1: '/images/dr_saba_original_portrait.png',
+  reel2: '/images/dr_saba_original_portrait.png',
 };
 
 export const CLINIC_INFO = {
